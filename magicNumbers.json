@@ -4,7 +4,7 @@
   "stwXPResetDay": 2,
   "playtimeXPResetDay": 4,
   "playtimeXPLimit": 4000000,
-  "questErrorDelay":2.0,
+  "questErrorDelayNew":5.0,
 
   "fulfillmentsToMissionRewards": {
     "1BF7BFF84BBCC52BD873999108947953": "CardPack:cardpack_hero_commando_vr",

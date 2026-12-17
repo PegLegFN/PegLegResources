@@ -309,6 +309,14 @@
     "AssetPath": "fortnitegame/plugins/gamefeatures/stw/stw_zones/content/world/zonethemes/criticalmission/bp_zt_criticalmission",
     "ImagePaths": {}
   },
+  "ZoneTheme:bp_zt_criticalmission_winter_c": {
+    "Type": "ZoneTheme",
+    "Name": "BP_ZT_CriticalMission_Winter_C",
+    "ItemName": "Play with Others",
+    "ItemDescription": "Find a mission with other players. You will get an extra bonus in addition to that mission\u0027s rewards.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/stw/stw_zones/content/world/zonethemes/criticalmission/bp_zt_criticalmission_winter",
+    "ImagePaths": {}
+  },
   "ZoneTheme:bp_zt_desert_bunker_c": {
     "Type": "ZoneTheme",
     "Name": "BP_ZT_Desert_Bunker_C",

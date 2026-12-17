@@ -342,6 +342,16 @@
       "LargePreview": "ExportedImages\\T-HeroXP-L.png"
     }
   },
+  "AccountResource:mapmastery_05_point_currency": {
+    "Type": "AccountResource",
+    "Name": "MapMastery_05_Point_Currency",
+    "ItemName": "Map Mastery Points",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/blastberryquests/content/items/persistentresources/mapmastery_05_point_currency.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_MapMasteryReward.png",
+      "LargePreview": "ExportedImages\\T_UI_MapMasteryReward.png"
+    }
+  },
   "AccountResource:peopleresource": {
     "Type": "AccountResource",
     "Name": "PeopleResource",

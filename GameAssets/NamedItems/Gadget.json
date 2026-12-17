@@ -83,6 +83,7 @@
     "Type": "Gadget",
     "Name": "G_Generic_BotTurret",
     "ItemName": "Stationary Hover Turret",
+    "ItemDescription": "Deploys a hovering turret that fires energy rounds [FireRate] at enemies within [Range] tile range for [Duration] seconds. [Explode]",
     "Rarity": "Common",
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/generic/gadgets/bot_turret/g_generic_botturret.uasset",
     "ImagePaths": {

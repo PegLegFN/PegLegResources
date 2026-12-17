@@ -29965,6 +29965,13 @@
       },
       "RawAlterations": [
         {
+          "AID": "Alteration:aid_att_coolingrate_t01",
+          "ExclusionNames": [
+            "CoolingRate",
+            "TopLevel.Ranged"
+          ]
+        },
+        {
           "AID": "Alteration:aid_att_critchance_t01",
           "ExclusionNames": [
             "CriticalChance"
@@ -29987,12 +29994,6 @@
           "ExclusionNames": [
             "RateofFire"
           ]
-        },
-        {
-          "AID": "Alteration:aid_att_reloadspeed_ranged_t01",
-          "ExclusionNames": [
-            "ReloadSpeed"
-          ]
         }
       ],
       "RequiredLevel": 5,
@@ -30004,27 +30005,29 @@
       },
       "RawAlterations": [
         {
-          "AID": "Alteration:aid_att_reloadspeed_ranged_t01",
+          "AID": "Alteration:aid_att_coolingrate_t01",
           "ExclusionNames": [
-            "ReloadSpeed"
-          ]
-        },
-        {
-          "AID": "Alteration:aid_att_weaponimpact_t01",
-          "ExclusionNames": [
-            "Impact"
-          ]
-        },
-        {
-          "AID": "Alteration:aid_att_stability_t01",
-          "ExclusionNames": [
-            "Stability"
+            "CoolingRate",
+            "TopLevel.Ranged"
           ]
         },
         {
           "AID": "Alteration:aid_att_maxdurability_t01",
           "ExclusionNames": [
             "Durability"
+          ]
+        },
+        {
+          "AID": "Alteration:aid_att_heatcapacity_t01",
+          "ExclusionNames": [
+            "HeatCapacity",
+            "TopLevel.Ranged"
+          ]
+        },
+        {
+          "AID": "Alteration:aid_att_stability_t01",
+          "ExclusionNames": [
+            "Stability"
           ]
         },
         {

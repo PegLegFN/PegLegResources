@@ -15,7 +15,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Air",
     "ItemName": "Wind Vortex",
-    "ItemDescription": "Sprinting increases jump height and grants an air dodge",
+    "ItemDescription": "Increases sprinting speed and sprinting jump height. Also nullifies fall damage. Jump height increased with each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/windvortex/paid_spriteboons_air.uasset",
     "ImagePaths": {
@@ -27,7 +27,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_AirSpeed",
     "ItemName": "Air Speed",
-    "ItemDescription": "Increases sprinting speed and sprinting jump height. Also nullifies fall damage.",
+    "ItemDescription": "Increases sprinting speed and sprinting jump height. Also nullifies fall damage. Jump height increased with each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/airspeed/paid_spriteboons_airspeed.uasset"
   },
@@ -55,10 +55,22 @@
       "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_LootPack.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_assassin": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_Assassin",
+    "ItemName": "Silent Infil",
+    "ItemDescription": "Remaining crouched for a few seconds grants cloak for a duration. Duration increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/assassin/paid_spriteboons_assassin.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_SilentInfil.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_SilentInfil.png"
+    }
+  },
   "PlayerAugment:paid_spriteboons_barreloffish": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_BarrelOfFish",
-    "ItemName": "Barry O\u0027Fish",
+    "ItemName": "Strong Swimmer",
     "ItemDescription": "Reduces tactical sprint stamina drain when in water. Gain Slap at max level!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7ms/content/gameplay/extractableboons/barreloffish/paid_spriteboons_barreloffish.uasset",
@@ -82,7 +94,7 @@
   "PlayerAugment:paid_spriteboons_bodyslam": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_BodySlam",
-    "ItemName": "Crash Bandicoot Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_BodySlam\u003E",
     "ItemDescription": "(Active - Jump In Air) Triggers a whirlwind attack, damaging and knocking back nearby enemies.",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/bodyslam/paid_spriteboons_bodyslam.uasset",
@@ -91,25 +103,49 @@
       "LargePreview": "ExportedImages\\T_UI_Bar_Whirlwind.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_bookwyrmsprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_BookwyrmSprite",
+    "ItemName": "Shared Wisdom",
+    "ItemDescription": "Sprites in your inventory gain a percentage of the Sprite XP you gain. Percentage increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/bookwyrm/paid_spriteboons_bookwyrmsprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_SharedWisdom.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_SharedWisdom.png"
+    }
+  },
   "PlayerAugment:paid_spriteboons_bosshealth": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_BossHealth",
     "ItemName": "Boss Health",
-    "ItemDescription": "Grants an increase to your max HP and Shield",
+    "ItemDescription": "Grants an increase to your max HP and Shield. Increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/bosshealth/paid_spriteboons_bosshealth.uasset",
     "ImagePaths": {
-      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png",
-      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png"
+      "SmallPreview": "ExportedImages\\T_UI_Bar_BossHealth.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_BossHealth.png"
     }
   },
   "PlayerAugment:paid_spriteboons_bulwarkbounty": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_BulwarkBounty",
-    "ItemName": "Bulwark Bounty",
-    "ItemDescription": "Upon earning an elimination, slowly replenish shield for you and nearby squad members for a duration",
+    "ItemName": "\u003CPAID_SpriteBoons_BulwarkBounty\u003E",
+    "ItemDescription": "Upon earning an elimination, slowly replenish shield for you and nearby squad members for a duration. Duration increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/bulwarkbounty/paid_spriteboons_bulwarkbounty.uasset"
+  },
+  "PlayerAugment:paid_spriteboons_burdeesprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_BurdeeSprite",
+    "ItemName": "Shared Snacks",
+    "ItemDescription": "Allies near you get a portion of any healing consumable you use. Shared amount increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/burdee/paid_spriteboons_burdeesprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_SharedSnacks.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_SharedSnacks.png"
+    }
   },
   "PlayerAugment:paid_spriteboons_bushranger": {
     "Type": "PlayerAugment",
@@ -138,7 +174,7 @@
   "PlayerAugment:paid_spriteboons_cargolying": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_CargoLying",
-    "ItemName": "One Wish Willow Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_CargoLying\u003E",
     "ItemDescription": "Extract other players equipped Sprites when eliminating them. Push everything away when damaged. Gets upset when removed and marks you on the map",
     "Rarity": "Mythic",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/cargolying/paid_spriteboons_cargolying.uasset",
@@ -150,8 +186,8 @@
   "PlayerAugment:paid_spriteboons_chaosaura": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_ChaosAura",
-    "ItemName": "Chaos Rush",
-    "ItemDescription": "Regenerate health over time when low. While regenerating, gain Cloak and low gravity!",
+    "ItemName": "\u003CPAID_SpriteBoons_ChaosAura\u003E",
+    "ItemDescription": "Regenerate health over time when low. While regenerating, gain Cloak and low gravity! Health regenerated increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/chaosaura/paid_spriteboons_chaosaura.uasset",
     "ImagePaths": {
@@ -163,12 +199,24 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_ChargedUp",
     "ItemName": "Charged Up",
-    "ItemDescription": "Gain a Shock Rock charge when you deal enough damage to enemies!",
+    "ItemDescription": "Gain a Shock Rock charge when you deal enough damage to enemies! Required damage decreases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/chargedup/paid_spriteboons_chargedup.uasset",
     "ImagePaths": {
-      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png",
-      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png"
+      "SmallPreview": "ExportedImages\\T_UI_Bar_ChargedUp.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_ChargedUp.png"
+    }
+  },
+  "PlayerAugment:paid_spriteboons_cheersprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_CheerSprite",
+    "ItemName": "Cheer Up",
+    "ItemDescription": "You get revived and revive your allies faster. Revive speed increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/cheer/paid_spriteboons_cheersprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteIcon.png",
+      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteIcon.png"
     }
   },
   "PlayerAugment:paid_spriteboons_coinpile": {
@@ -187,7 +235,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Collector",
     "ItemName": "Collector",
-    "ItemDescription": "You have a chance to find additional rare items when opening chests",
+    "ItemDescription": "You have a chance to find additional rare items when opening chests. Chance increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/collector/paid_spriteboons_collector.uasset",
     "ImagePaths": {
@@ -199,12 +247,24 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_ComeAtMe",
     "ItemName": "Come At Me",
-    "ItemDescription": "Emits a ping for rare Sprite Variants nearby, but marks you on the map",
+    "ItemDescription": "Emits a ping for players with rare sprites nearby, but marks you on the map. Ping radius increases at each Level Up!",
     "Rarity": "Epic",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/comeatme/paid_spriteboons_comeatme.uasset",
     "ImagePaths": {
-      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_HydroHealing.png",
-      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_HydroHealing.png"
+      "SmallPreview": "ExportedImages\\T_UI_Bar_ComeAtMe.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_ComeAtMe.png"
+    }
+  },
+  "PlayerAugment:paid_spriteboons_commando": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_Commando",
+    "ItemName": "Full Armory",
+    "ItemDescription": "Gain ammo with each Level Up! At max level, each elimination grants ammo!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/commando/paid_spriteboons_commando.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_FullArmory.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_FullArmory.png"
     }
   },
   "PlayerAugment:paid_spriteboons_compass": {
@@ -283,14 +343,14 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_DarkIntel",
     "ItemName": "Dark Intel",
-    "ItemDescription": "Players who attack you are marked for a duration",
+    "ItemDescription": "Players who attack you are marked for a duration. Increases in duration at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/darkintel/paid_spriteboons_darkintel.uasset"
   },
   "PlayerAugment:paid_spriteboons_doublejump": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_DoubleJump",
-    "ItemName": "Jackrabbit Sprite",
+    "ItemName": "Air Hop",
     "ItemDescription": "(Active - Jump In Air) Double Jump",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/doublejump/paid_spriteboons_doublejump.uasset",
@@ -329,11 +389,7 @@
     "ItemName": "Extractable Expert",
     "ItemDescription": "5% chance for your squad to find rare Sprite Variants from looting chests",
     "Rarity": "Rare",
-    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/extractableexpert/paid_spriteboons_extractableexpert.uasset",
-    "ImagePaths": {
-      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_ExtractableExpert.png",
-      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_ExtractableExpert.png"
-    }
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/extractableexpert/paid_spriteboons_extractableexpert.uasset"
   },
   "PlayerAugment:paid_spriteboons_feedjet": {
     "Type": "PlayerAugment",
@@ -351,7 +407,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_FireflyFrenzy",
     "ItemName": "Firefly Frenzy",
-    "ItemDescription": "Creates a fiery burst when you deal enough damage to an enemy!",
+    "ItemDescription": "Creates a fiery burst when you deal enough damage to an enemy! Required damage decreases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/fireflyfrenzy/paid_spriteboons_fireflyfrenzy.uasset",
     "ImagePaths": {
@@ -371,11 +427,23 @@
       "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_ShrapnelDamage.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_forageablehealth": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_ForageableHealth",
+    "ItemName": "Hearty Gains",
+    "ItemDescription": "Chance to find food when looting containers and food grants bonus healing! Chance increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/forageable/paid_spriteboons_forageablehealth.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_HeartyGains.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_HeartyGains.png"
+    }
+  },
   "PlayerAugment:paid_spriteboons_fossilmeal": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_FossilMeal",
-    "ItemName": "Batman Cape",
-    "ItemDescription": "Grants the ability to launch in the air and deploy the Bat Cape!",
+    "ItemName": "\u003CPAID_SpriteBoons_FossilMeal\u003E",
+    "ItemDescription": "Grants the ability to deploy the Bat Cape midair! Launch height increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/fossilmeal/paid_spriteboons_fossilmeal.uasset",
     "ImagePaths": {
@@ -386,7 +454,7 @@
   "PlayerAugment:paid_spriteboons_ghostdamage": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_GhostDamage",
-    "ItemName": "Blinky Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_GhostDamage\u003E",
     "ItemDescription": "Grants cloak for a duration when you take damage.",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/ghostdamage/paid_spriteboons_ghostdamage.uasset",
@@ -399,12 +467,12 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_GhostReload",
     "ItemName": "Ghost Reload",
-    "ItemDescription": "Grants cloak for a duration upon reloading",
+    "ItemDescription": "Grants cloak for a duration upon reloading. Increases in duration at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/ghostreload/paid_spriteboons_ghostreload.uasset",
     "ImagePaths": {
-      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png",
-      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png"
+      "SmallPreview": "ExportedImages\\T_UI_Bar_GhostReload.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_GhostReload.png"
     }
   },
   "PlayerAugment:paid_spriteboons_giganticbagel": {
@@ -439,6 +507,18 @@
       "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_habanerosprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_HabaneroSprite",
+    "ItemName": "Spicy Strides",
+    "ItemDescription": "When you sprint, gain Spicy for a few seconds. Decreased cooldown with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/habanero/paid_spriteboons_habanerosprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteIcon.png",
+      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteIcon.png"
+    }
+  },
   "PlayerAugment:paid_spriteboons_hauntedhelpers": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_HauntedHelpers",
@@ -455,7 +535,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Headshot",
     "ItemName": "Ghost Reload",
-    "ItemDescription": "Grants cloak for a duration upon reloading",
+    "ItemDescription": "Grants cloak for a duration upon reloading. Increases in duration at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/headshot/paid_spriteboons_headshot.uasset",
     "ImagePaths": {
@@ -502,7 +582,7 @@
   "PlayerAugment:paid_spriteboons_improvedslide": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_ImprovedSlide",
-    "ItemName": "Mega Man Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_ImprovedSlide\u003E",
     "ItemDescription": "Slip and slide around with reduced friction while Sliding.",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/improvedslide/paid_spriteboons_improvedslide.uasset",
@@ -514,7 +594,7 @@
   "PlayerAugment:paid_spriteboons_increasedmelee": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_IncreasedMelee",
-    "ItemName": "The Deer Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_IncreasedMelee\u003E",
     "ItemDescription": "Melee attacks deal more damage.",
     "Rarity": "Legendary",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/increasedmelee/paid_spriteboons_increasedmelee.uasset",
@@ -526,7 +606,7 @@
   "PlayerAugment:paid_spriteboons_increaseheals": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_IncreaseHeals",
-    "ItemName": "Morgana Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_IncreaseHeals\u003E",
     "ItemDescription": "Increases the effectiveness of healing items.",
     "Rarity": "Epic",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/increaseheals/paid_spriteboons_increaseheals.uasset",
@@ -539,7 +619,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_InfiniteAmmo",
     "ItemName": "Possibly Nothing",
-    "ItemDescription": "Possibly nothing... or infinitely something",
+    "ItemDescription": "Gain infinite magazine size while this sprite is max level! Still consumes ammo.",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/infiniteammo/paid_spriteboons_infiniteammo.uasset",
     "ImagePaths": {
@@ -547,11 +627,23 @@
       "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_infinitysprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_InfinitySprite",
+    "ItemName": "Surpassing Infinity",
+    "ItemDescription": "While you\u0027re an Infinite and at max level, you can equip 2 Infinite rarity items. Eliminating other Infinites levels this sprite up to max.",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/infinity/paid_spriteboons_infinitysprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bard_SurpassingInfinity.png",
+      "LargePreview": "ExportedImages\\T_UI_Bard_SurpassingInfinity.png"
+    }
+  },
   "PlayerAugment:paid_spriteboons_inflated": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Inflated",
     "ItemName": "Inflated",
-    "ItemDescription": "Swim speed greatly increased. Taking damage also briefly increases movement speed.",
+    "ItemDescription": "Swim speed greatly increased. Taking damage also briefly increases movement speed. Increases in power at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/inflated/paid_spriteboons_inflated.uasset"
   },
@@ -559,7 +651,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_JamSession",
     "ItemName": "Jam Session",
-    "ItemDescription": "Emoting or Jamming replenishes shields",
+    "ItemDescription": "Emoting or Jamming replenishes shields. Increases in power at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/jamsession/paid_spriteboons_jamsession.uasset",
     "ImagePaths": {
@@ -594,13 +686,25 @@
   "PlayerAugment:paid_spriteboons_klombo": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Klombo",
-    "ItemName": "Klombo Sprite",
+    "ItemName": "Rewarding Meals",
     "ItemDescription": "Grants random items at each level, only levels up by consuming items.",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/klombo/paid_spriteboons_klombo.uasset",
     "ImagePaths": {
       "SmallPreview": "ExportedImages\\T_UI_Bar_Klombo.png",
       "LargePreview": "ExportedImages\\T_UI_Bar_Klombo.png"
+    }
+  },
+  "PlayerAugment:paid_spriteboons_knightsprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_KnightSprite",
+    "ItemName": "Knight\u0027s Resolve",
+    "ItemDescription": "When your shield breaks, a shield bubble jr. spawns on top of you! Bubble duration increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/knight/paid_spriteboons_knightsprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_KnightsResolve.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_KnightsResolve.png"
     }
   },
   "PlayerAugment:paid_spriteboons_lastshotdamage": {
@@ -619,7 +723,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Maniac",
     "ItemName": "Scepter Smash",
-    "ItemDescription": "Your Pickaxe deals more damage ",
+    "ItemDescription": "Your Pickaxe deals more damage. Increases in damage at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/maniac/paid_spriteboons_maniac.uasset",
     "ImagePaths": {
@@ -663,10 +767,22 @@
       "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_ShrapnelDamage.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_motorheadsprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_MotorheadSprite",
+    "ItemName": "Suped Up",
+    "ItemDescription": "Vehicles you ride have extra health and consume fuel more slowly. Extra health increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/motorhead/paid_spriteboons_motorheadsprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_SupedUp.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_SupedUp.png"
+    }
+  },
   "PlayerAugment:paid_spriteboons_narrowflea": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_NarrowFlea",
-    "ItemName": "Sonic Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_NarrowFlea\u003E",
     "ItemDescription": "Gotta Go Fast! Sprint faster with each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/narrowflea/paid_spriteboons_narrowflea.uasset",
@@ -690,7 +806,7 @@
   "PlayerAugment:paid_spriteboons_narrowfleamonkey": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_NarrowFleaMonkey",
-    "ItemName": "Tails Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_NarrowFleaMonkey\u003E",
     "ItemDescription": "(Active - Jump In Air) Hover with the help of Tails!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/narrowfleamonkey/paid_spriteboons_narrowfleamonkey.uasset",
@@ -699,11 +815,23 @@
       "LargePreview": "ExportedImages\\T_UI_Bar_NarrowFleaMonkey.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_noxsprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_NoxSprite",
+    "ItemName": "Nox Haste",
+    "ItemDescription": "All cooldown and recharge times are reduced! Reduction increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/nox/paid_spriteboons_noxsprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_NoxHaste.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_NoxHaste.png"
+    }
+  },
   "PlayerAugment:paid_spriteboons_overdriveparkour": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_OverdriveParkour",
     "ItemName": "Overdrive Parkour",
-    "ItemDescription": "Gain the Overdrive effect when you Mantle, Hurdle, or Wall Scramble",
+    "ItemDescription": "Gain the Overdrive effect when you Mantle, Hurdle, or Wall Scramble. Duration increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/overdriveparkour/paid_spriteboons_overdriveparkour.uasset",
     "ImagePaths": {
@@ -750,7 +878,7 @@
   "PlayerAugment:paid_spriteboons_peelybone": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_PeelyBone",
-    "ItemName": "Halfpeel\u0027d",
+    "ItemName": "Marked Graves",
     "ItemDescription": "Marks eliminations on the map. Effect radius increases with each level up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7ms/content/gameplay/extractableboons/peelybones/paid_spriteboons_peelybone.uasset",
@@ -810,7 +938,7 @@
   "PlayerAugment:paid_spriteboons_reloadovertime": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_ReloadOverTime",
-    "ItemName": "Shadow Sprite",
+    "ItemName": "\u003CPAID_SpriteBoons_ReloadOverTime\u003E",
     "ItemDescription": "Automatically reload unequipped weapons over time. Reloads equipped weapon at max level. ",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/reloadovertime/paid_spriteboons_reloadovertime.uasset",
@@ -858,8 +986,8 @@
   "PlayerAugment:paid_spriteboons_scout": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Scout",
-    "ItemName": "Scout Perk",
-    "ItemDescription": "Enemy player foot trails are visible in the world for your Squad",
+    "ItemName": "Scout",
+    "ItemDescription": "Enemy player foot trails are visible in the world for your Squad. Duration increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/scout/paid_spriteboons_scout.uasset",
     "ImagePaths": {
@@ -870,8 +998,8 @@
   "PlayerAugment:paid_spriteboons_showboat": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Showboat",
-    "ItemName": "Showboat",
-    "ItemDescription": "Sprinting for a short time makes your slide destructive. Slidekicking enemies increases rate of fire and reload speed",
+    "ItemName": "\u003CPAID_SpriteBoons_Showboat\u003E",
+    "ItemDescription": "Sprinting for a short time makes your slide destructive. Slidekicking enemies increases rate of fire and reload speed. Increases in power at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/showboat/paid_spriteboons_showboat.uasset",
     "ImagePaths": {
@@ -895,12 +1023,24 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Siphon",
     "ItemName": "Siphon",
-    "ItemDescription": "Siphon some health and shields when you eliminate an opponent",
+    "ItemDescription": "Siphon some health and shields when you eliminate an opponent. Increases in power at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/siphon/paid_spriteboons_siphon.uasset",
     "ImagePaths": {
       "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png",
       "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png"
+    }
+  },
+  "PlayerAugment:paid_spriteboons_snowmansprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_SnowmanSprite",
+    "ItemName": "Snowy Surprise",
+    "ItemDescription": "Power up your sliding with ice, allowing you to slide faster. Speed increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/snowman/paid_spriteboons_snowmansprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteIcon.png",
+      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteIcon.png"
     }
   },
   "PlayerAugment:paid_spriteboons_solargranny": {
@@ -930,7 +1070,7 @@
   "PlayerAugment:paid_spriteboons_squibbly": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Squibbly",
-    "ItemName": "Lil\u0027 Squibbly",
+    "ItemName": "Sunken Treasure",
     "ItemDescription": "Fish fishing spots by jumping into them and gain bonus loot. Earn more and better items as you level up!",
     "Rarity": "Epic",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7ms/content/gameplay/extractableboons/squibbly/paid_spriteboons_squibbly.uasset",
@@ -942,7 +1082,7 @@
   "PlayerAugment:paid_spriteboons_starlight": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_StarLight",
-    "ItemName": "Sweet Dreams",
+    "ItemName": "Loot Pack",
     "ItemDescription": "Grants a random item at each level, exploding with Mythic loot at Max Level. Loot value increases at each Level Up!",
     "Rarity": "Mythic",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7ms/content/gameplay/extractableboons/starlight/paid_spriteboons_starlight.uasset",
@@ -955,7 +1095,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_StarterPack",
     "ItemName": "Loot Pack",
-    "ItemDescription": "Grants a random item at each level, exploding with legendary loot at Max Level",
+    "ItemDescription": "Grants a random item at each level, exploding with legendary loot at Max Level. Loot value increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/starterpack/paid_spriteboons_starterpack.uasset",
     "ImagePaths": {
@@ -999,12 +1139,12 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_SuperShield",
     "ItemName": "Super Shield",
-    "ItemDescription": "Spawn a Shield Bubble Jr. when you use a healing item on yourself (excluding splashes and grenades)",
+    "ItemDescription": "Spawn a Shield Bubble Jr. when you use a healing item on yourself (excluding splashes and grenades). Increases in duration at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/supershield/paid_spriteboons_supershield.uasset",
     "ImagePaths": {
-      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png",
-      "LargePreview": "ExportedImages\\T_UI_SpriteExtraction_Perk_InfiniteAmmo.png"
+      "SmallPreview": "ExportedImages\\T_UI_Bar_SuperShield.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_SuperShield.png"
     }
   },
   "PlayerAugment:paid_spriteboons_supershot": {
@@ -1054,7 +1194,7 @@
   "PlayerAugment:paid_spriteboons_treasurechest": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_TreasureChest",
-    "ItemName": "Chester",
+    "ItemName": "Bonus Prize",
     "ItemDescription": "Grants a chance to spawn extra loot from Treasure Chests and nullifies fall damage. Increased chance of spawning an extra loot item with each Level Up!",
     "Rarity": "Epic",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7ms/content/gameplay/extractableboons/treasurechest/paid_spriteboons_treasurechest.uasset",
@@ -1073,6 +1213,18 @@
     "ImagePaths": {
       "SmallPreview": "ExportedImages\\T_UI_Bar_TreasureMap.png",
       "LargePreview": "ExportedImages\\T_UI_Bar_TreasureMap.png"
+    }
+  },
+  "PlayerAugment:paid_spriteboons_triagesprite": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_TriageSprite",
+    "ItemName": "First Aid",
+    "ItemDescription": "All healing effects now heal for more! Bonus increases with each Level Up!",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/extractableboons/triage/paid_spriteboons_triagesprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Bar_FirstAid.png",
+      "LargePreview": "ExportedImages\\T_UI_Bar_FirstAid.png"
     }
   },
   "PlayerAugment:paid_spriteboons_uglytracking": {
@@ -1191,6 +1343,14 @@
       "LargePreview": "ExportedImages\\T_UI_Bar_Jeweled.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_variant_legendaryloot": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_Variant_LegendaryLoot",
+    "ItemName": "Frozen Loot",
+    "ItemDescription": "Low chance of finding very rare loot in each chest opened",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/variantboons/variantlegendaryloot/paid_spriteboons_variant_legendaryloot.uasset"
+  },
   "PlayerAugment:paid_spriteboons_variant_liquidgold": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Variant_LiquidGold",
@@ -1227,6 +1387,14 @@
       "LargePreview": "ExportedImages\\T_UI_Bar_SpriteBoost.png"
     }
   },
+  "PlayerAugment:paid_spriteboons_variant_spritedust": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_SpriteBoons_Variant_SpriteDust",
+    "ItemName": "Infinite Sprite Dust",
+    "ItemDescription": "While in Infinite POIs, passively gain Sprite Dust every few seconds.",
+    "Rarity": "Rare",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/variantboons/variantspritedust/paid_spriteboons_variant_spritedust.uasset"
+  },
   "PlayerAugment:paid_spriteboons_variant_tricktreat": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Variant_TrickTreat",
@@ -1242,8 +1410,8 @@
   "PlayerAugment:paid_spriteboons_void": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Void",
-    "ItemName": "Knockdown Revealer",
-    "ItemDescription": "Knocking players reveals others nearby",
+    "ItemName": "\u003CPAID_SpriteBoons_Void\u003E",
+    "ItemDescription": "Knocking players reveals others nearby. Mark duration increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/void/paid_spriteboons_void.uasset",
     "ImagePaths": {
@@ -1255,7 +1423,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_Water",
     "ItemName": "Hydro Healing",
-    "ItemDescription": "Replenish shield while in water for you and your nearby Squad!",
+    "ItemDescription": "Replenish shield while in water for you and your nearby Squad! Healing power increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/water/paid_spriteboons_water.uasset",
     "ImagePaths": {
@@ -1279,7 +1447,7 @@
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_WeaponSmith",
     "ItemName": "WeaponSmith",
-    "ItemDescription": "Opening ammo boxes has a chance to grant a weapon upgrade",
+    "ItemDescription": "Opening ammo boxes has a chance to grant a weapon upgrade. Chance increases at each Level Up!",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s3/content/gameplay/extractableboons/weaponsmith/paid_spriteboons_weaponsmith.uasset"
   },
@@ -1298,7 +1466,7 @@
   "PlayerAugment:paid_spriteboons_winnera": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_WinnerA",
-    "ItemName": "Pond Sprite",
+    "ItemName": "Extra Bouncy",
     "ItemDescription": "(Active) - Jump shortly after landing to trigger a Super Jump, if charges are present. Gain charges over time",
     "Rarity": "Epic",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/winnera/paid_spriteboons_winnera.uasset",
@@ -1310,7 +1478,7 @@
   "PlayerAugment:paid_spriteboons_winnerb": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_WinnerB",
-    "ItemName": "X-Ray Sprite",
+    "ItemName": "Heightened Senses",
     "ItemDescription": "Periodically mark enemies in an area around you.",
     "Rarity": "Legendary",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/winnerb/paid_spriteboons_winnerb.uasset",
@@ -1322,7 +1490,7 @@
   "PlayerAugment:paid_spriteboons_winnerc": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_WinnerC",
-    "ItemName": "Onigiri Sprite",
+    "ItemName": "Energizing Meal",
     "ItemDescription": "Applies Overdrive after eating or drinking a Consumable.",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/winnerc/paid_spriteboons_winnerc.uasset",
@@ -1346,7 +1514,7 @@
   "PlayerAugment:paid_spriteboons_winnere": {
     "Type": "PlayerAugment",
     "Name": "PAID_SpriteBoons_WinnerE",
-    "ItemName": "Honey Sprite",
+    "ItemName": "Not the Bees!",
     "ItemDescription": "Chance to spawn bees at the hit location upon dealing damage with a ranged weapon",
     "Rarity": "Rare",
     "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch7s4/content/gameplay/extractableboons/winnere/paid_spriteboons_winnere.uasset",
@@ -1366,5 +1534,13 @@
       "SmallPreview": "ExportedImages\\T_UI_Bar_YortMelee.png",
       "LargePreview": "ExportedImages\\T_UI_Bar_YortMelee.png"
     }
+  },
+  "PlayerAugment:paid_sprites_glitcherror": {
+    "Type": "PlayerAugment",
+    "Name": "PAID_Sprites_GlitchError",
+    "ItemName": "404 Error",
+    "ItemDescription": "Upgrades a random item in the player\u0027s inventory with each Level Up!",
+    "Rarity": "Uncommon",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/spriteboons_ch8s1/content/gameplay/glitcherror/paid_sprites_glitcherror.uasset"
   }
 }

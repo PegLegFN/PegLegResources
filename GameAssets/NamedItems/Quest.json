@@ -41567,7 +41567,7 @@
       {
         "BackendName": "phoenix_destroy_c2",
         "Count": 15,
-        "Description": "Destroy street lights.",
+        "Description": "Destroy street lights in a Frozen Fjords Venture zone : Chilly Cove and Crackshot\u0027s Neighborood hexes only!",
         "HudShortDescription": "Street Lights Destroyed"
       }
     ],
@@ -41799,7 +41799,7 @@
       {
         "BackendName": "phoenix_fetch_quest_c1",
         "Count": 7,
-        "Description": "Collect festive bags of slush",
+        "Description": "Collect festive bags of slush in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Bags of Slush Collected"
       }
     ],
@@ -41833,7 +41833,7 @@
       {
         "BackendName": "phoenix_fetch_quest_c10",
         "Count": 9,
-        "Description": "Light Christmas Candles throughout the land!",
+        "Description": "Light Christmas Candles in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Candles Lit"
       }
     ],
@@ -41861,7 +41861,7 @@
       {
         "BackendName": "phoenix_fetch_quest_c5",
         "Count": 6,
-        "Description": "Find and collect Willow\u0027s presents",
+        "Description": "Find and collect Willow\u0027s presents in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Presents Collected"
       }
     ],
@@ -41895,19 +41895,19 @@
       {
         "BackendName": "Phoenix_Fetch_Quest_C9_a",
         "Count": 3,
-        "Description": "Find Books to Inspire Ted",
+        "Description": "Find Books to Inspire Ted in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Books Found"
       },
       {
         "BackendName": "Phoenix_Fetch_Quest_C9_b",
         "Count": 2,
-        "Description": "Find Toys to Inspire Ted",
+        "Description": "Find Toys to Inspire Ted in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Toys Found"
       },
       {
         "BackendName": "Phoenix_Fetch_Quest_C9_c",
         "Count": 2,
-        "Description": "Find Televisions to Inspire Ted",
+        "Description": "Find Televisions to Inspire Ted in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Televisions Found"
       }
     ],
@@ -42043,7 +42043,7 @@
       {
         "BackendName": "phoenix_gathercollect_quest_c8",
         "Count": 7,
-        "Description": "Find your seat, the season\u0027s worst dinner party is about to begin.",
+        "Description": "Find your seat in a Frozen Fjords Venture zone : Chilly Cove hexes only, the season\u0027s worst dinner party is about to begin!",
         "HudShortDescription": "Table Assignments Found"
       }
     ],
@@ -42146,7 +42146,7 @@
       {
         "BackendName": "phoenix_reactivefetch_c7",
         "Count": 8,
-        "Description": "Help the Misfit Toys find the worst gifts ever!",
+        "Description": "Help the Misfit Toys find the worst gifts ever in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Find Gifts to Give"
       },
       {
@@ -42296,7 +42296,7 @@
       {
         "BackendName": "phoenix_eliminate_quest_c4",
         "Count": 30,
-        "Description": "Eliminate Husks with headshots.",
+        "Description": "Eliminate Husks with headshots in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Husks eliminated with headshots"
       }
     ],
@@ -42330,19 +42330,19 @@
       {
         "BackendName": "phoenix_rescuehero_quest_c6_a",
         "Count": 1,
-        "Description": "Reunite with Ted",
+        "Description": "Reunite with Ted in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Ted found"
       },
       {
         "BackendName": "phoenix_rescuehero_quest_c6_b",
         "Count": 1,
-        "Description": "Reunite with Jilly Teacup",
+        "Description": "Reunite with Jilly Teacup in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Jilly found"
       },
       {
         "BackendName": "phoenix_rescuehero_quest_c6_c",
         "Count": 1,
-        "Description": "Reunite with Tank Gatling",
+        "Description": "Reunite with Tank Gatling in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Tank Gatling found"
       }
     ],
@@ -43260,7 +43260,7 @@
       {
         "BackendName": "phoenix_survivor_quest_c3",
         "Count": 6,
-        "Description": "Rescue survivors!",
+        "Description": "Rescue survivors in a Frozen Fjords Venture zone : Chilly Cove and Boreal Base hexes only!",
         "HudShortDescription": "Survivors Found"
       }
     ],
@@ -44830,7 +44830,7 @@
     "Name": "PickaxeQuest_STW003_Tier_4",
     "ItemName": "Hydraulic Wrecker",
     "Category": "SideQuests",
-    "ItemDescription": "Earn Level 2 Pickaxe upgrade. Visit the Command tab, select Upgrades, select Tools, and assign skill points to Pickaxe Upgrade.",
+    "ItemDescription": "Reach Homebase Level 50 to earn level 2 Pickaxe upgrade.",
     "Objectives": [
       {
         "BackendName": "pickaxequest_stw003_tier_4",
@@ -44864,7 +44864,7 @@
     "Name": "PickaxeQuest_STW004_Tier_5",
     "ItemName": "Vindertech Elite",
     "Category": "SideQuests",
-    "ItemDescription": "Earn Level 4 Pickaxe upgrade. Visit the Command tab, select Upgrades, select Tools, and assign skill points to Pickaxe Upgrade.",
+    "ItemDescription": "Reach Homebase Level 115 to earn level 4 Pickaxe upgrade.",
     "Objectives": [
       {
         "BackendName": "pickaxequest_stw004_tier_5",
@@ -44898,7 +44898,7 @@
     "Name": "PickaxeQuest_STW005_Tier_6",
     "ItemName": "Laser Pick",
     "Category": "SideQuests",
-    "ItemDescription": "Earn Level 6 Pickaxe upgrade. Visit the Command tab, select Upgrades, select Tools, and assign skill points to Pickaxe Upgrade.",
+    "ItemDescription": "Reach Homebase Level 195 to earn level 6 Pickaxe upgrade.",
     "Objectives": [
       {
         "BackendName": "pickaxequest_stw005_tier_6",
@@ -44932,7 +44932,7 @@
     "Name": "PickaxeQuest_STW006_Tier_7",
     "ItemName": "Axehammer",
     "Category": "SideQuests",
-    "ItemDescription": "Earn Level 8 Pickaxe upgrade. Visit the Command tab, select Upgrades, select Tools, and assign skill points to Pickaxe Upgrade.",
+    "ItemDescription": "Reach Homebase Level 275 to earn level 8 Pickaxe upgrade.",
     "Objectives": [
       {
         "BackendName": "pickaxequest_stw006_tier_7",
@@ -54571,13 +54571,13 @@
     "Name": "S11_ReactiveKill_Quest_F2",
     "ItemName": "Holiday Fear",
     "Category": "LTE_Season11F",
-    "ItemDescription": "Husks have been making a mockery of the season by wearing discourteous costumes. Crackshot demands Santa Husky Husks and Mrs. Claus Lobbers be taught a lesson. ",
+    "ItemDescription": "Husks have been making a mockery of the season by wearing discourteous costumes. Crackshot demands Santa Sploders and Mrs. Claus Lobbers be taught a lesson. ",
     "Objectives": [
       {
         "BackendName": "s11_reactivekill_quest_f2",
         "Count": 10,
-        "Description": "Eliminate Santa Husky Husks and Mrs. Claus Lobbers",
-        "HudShortDescription": "Santa Husky Husks and Mrs. Claus Lobbers eliminated"
+        "Description": "Eliminate Santa Sploders and Mrs. Claus Lobbers",
+        "HudShortDescription": "Santa Sploders and Mrs. Claus Lobbers eliminated"
       }
     ],
     "Rewards": [

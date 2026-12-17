@@ -36,7 +36,10 @@
       "ImpactDamage": 20.0,
       "StunTime": 0.0
     },
+    "CooldownSeconds": 100.0,
+    "EnergyCost": 50.0,
     "GrantedTag": "Granted.Ability.Commando.GoinCommando",
+    "ItemDescription": "Equip a minigun which deals 23 physical damage per shot and fires 18 shots per second. Lasts 10 seconds.",
     "PreferredQuickbarSlot": 7,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/commando/actives/goincommando/kit_commando_goincommando.uasset",
     "ImagePaths": {
@@ -51,12 +54,16 @@
       "BaseCritChance": 0.15,
       "BaseCritDamage": 0.75,
       "Damage": 60.0,
+      "Duration": 10.0,
       "EnvDamage": 19.0,
       "FireRate": 6.0,
       "ImpactDamage": 32.0,
       "StunTime": 0.0
     },
+    "CooldownSeconds": 100.0,
+    "EnergyCost": 50.0,
     "GrantedTag": "Granted.Ability.Commando.LeftyAndRighty",
+    "ItemDescription": "Equip two pistols which deal 60 physical damage per shot and fire 6 shots per second. Lasts 10 seconds.",
     "PreferredQuickbarSlot": 7,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/commando/actives/leftyandrighty/kit_commando_leftyandrighty.uasset",
     "ImagePaths": {
@@ -95,7 +102,10 @@
       "ImpactDamage": 1500.0,
       "StunTime": 0.0
     },
+    "CooldownSeconds": 25.0,
+    "EnergyCost": 30.0,
     "GrantedTag": "Granted.Ability.Commando.Shockwave",
+    "ItemDescription": "Slam a grenade into the ground, knocking back and dealing 102 energy damage to nearby enemies.",
     "PreferredQuickbarSlot": 9,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/commando/actives/shockwave/kit_commando_shockwave.uasset",
     "ImagePaths": {
@@ -130,7 +140,10 @@
       "ImpactDamage": 800.0,
       "StunTime": 0.0
     },
+    "CooldownSeconds": 15.0,
+    "EnergyCost": 20.0,
     "GrantedTag": "Granted.Ability.Constructor.BullRush",
+    "ItemDescription": "Charge forward ? tiles, dealing 104 physical damage to enemies and pushing them away with your shield.",
     "PreferredQuickbarSlot": 7,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/constructor/actives/bullrush/kit_constructor_bullrush.uasset",
     "ImagePaths": {
@@ -167,11 +180,15 @@
       "BaseCritChance": 0.0,
       "BaseCritDamage": 0.0,
       "Damage": 314.0,
+      "Duration": 16.0,
       "EnvDamage": 11.0,
       "ImpactDamage": 350.0,
       "StunTime": 3.5
     },
+    "CooldownSeconds": 0.0,
+    "EnergyCost": 50.0,
     "GrantedTag": "Granted.Ability.Constructor.GoinConstructor",
+    "ItemDescription": "Equip a hammer which deals 314 physical damage per hit and a shield that grants ? Armor, and Taunts nearby enemies while it is raised. Gain ? base armor. Lasts 16 seconds. At the end of the ability, explode, knocking back enemies. ",
     "PreferredQuickbarSlot": 7,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/constructor/actives/goinconstructor/kit_constructor_goinconstructor.uasset",
     "ImagePaths": {
@@ -237,7 +254,10 @@
       "ImpactDamage": 0.0,
       "StunTime": 0.0
     },
+    "CooldownSeconds": 45.0,
+    "EnergyCost": 40.0,
     "GrantedTag": "Granted.Ability.Constructor.PlasmaPulse",
+    "ItemDescription": "Deploy a device which spews plasma mines for 6 seconds. Each mine deals 46 energy damage.",
     "PreferredQuickbarSlot": 8,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/constructor/actives/plasmapulse/kit_constructor_plasmapulse.uasset",
     "ImagePaths": {
@@ -310,7 +330,10 @@
       "ImpactDamage": 0.0,
       "StunTime": 0.0
     },
+    "CooldownSeconds": 15.0,
+    "EnergyCost": 30.0,
     "GrantedTag": "Granted.Ability.Ninja.KunaiStorm",
+    "ItemDescription": "Vault into the air and hurl a barrage of kunai at your enemies. Each kunai deals 184 damage.",
     "PreferredQuickbarSlot": 9,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/ninja/actives/kunaistorm/kit_ninja_kunaistorm.uasset",
     "ImagePaths": {
@@ -371,7 +394,10 @@
       "ImpactDamage": 0.0,
       "StunTime": 0.0
     },
+    "CooldownSeconds": 10.0,
+    "EnergyCost": 30.0,
     "GrantedTag": "Granted.Ability.Ninja.ThrowingStars",
+    "ItemDescription": "Unleash a volley of throwing stars, which deal 87 damage.",
     "PreferredQuickbarSlot": 8,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/ninja/actives/throwingstars/kit_ninja_throwingstars.uasset",
     "ImagePaths": {
@@ -414,7 +440,10 @@
       "ImpactDamage": 900.0,
       "StunTime": 0.0
     },
+    "CooldownSeconds": 15.0,
+    "EnergyCost": 40.0,
     "GrantedTag": "Granted.Ability.Outlander.GroundWave",
+    "ItemDescription": "Smash the ground, creating a fissure of energy which deals 114 energy damage to enemies.",
     "PreferredQuickbarSlot": 9,
     "AssetPath": "fortnitegame/plugins/gamefeatures/savetheworld/content/abilities/player/outlander/actives/groundwave/kit_outlander_groundwave.uasset",
     "ImagePaths": {

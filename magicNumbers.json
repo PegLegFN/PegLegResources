@@ -1,11 +1,9 @@
 {
   "comment": "This file was originally for any data that Epic doesnt provide in the game files, or that are to inconvenient to extract from the game files",
-
   "stwXPResetDay": 2,
   "playtimeXPResetDay": 4,
   "playtimeXPLimit": 4000000,
-  "questErrorDelayNew":5.0,
-
+  "questErrorDelayNew": 5.0,
   "fulfillmentsToMissionRewards": {
     "1BF7BFF84BBCC52BD873999108947953": "CardPack:cardpack_hero_commando_vr",
     "63DF20E845940D7264D778AE0784FF6D": "CardPack:cardpack_hero_commando_sr",
@@ -23,48 +21,39 @@
     "317D97C34E085CE9DA5F6295D2C40887": "CardPack:cardpack_manager_engineer_sr",
     "56A3574E49688095BEADC28A639C66C5": "CardPack:cardpack_manager_doctor_sr"
   },
-  "fallbackFulfillmentUK":"Token:athena_unrevealedsummerquest",
-  "fallbackFulfillment":"CardPack:cardpack_manager_trainer_sr",
-
-  "questTemplateToItemLevelCap":{
-    "Quest:outpostquest_t1_l6":20,
-    "Quest:plankertonquest_outpost_l4":30,
-    "Quest:cannyvalleyquest_outpost_l2":40,
-    "Quest:cannyvalleyquest_outpost_l6":60
+  "fallbackFulfillmentUK": "Token:athena_unrevealedsummerquest",
+  "fallbackFulfillment": "CardPack:cardpack_manager_trainer_sr",
+  "questTemplateToItemLevelCap": {
+    "Quest:outpostquest_t1_l6": 20,
+    "Quest:plankertonquest_outpost_l4": 30,
+    "Quest:cannyvalleyquest_outpost_l2": 40,
+    "Quest:cannyvalleyquest_outpost_l6": 60
   },
-
-  "secretMissionQuests":{
-    "CannyValleyQuest_Filler_2_D1":[
+  "secretMissionQuests": {
+    "CannyValleyQuest_Filler_2_D1": [
       "Quest:outpostquest_t3_l1",
       "Quest:cannyvalleyquest_filler_1_d1",
       "Quest:cannyvalleyquest_filler_2_d1"
     ]
   },
-
-  "powerHourSchedule":{
+  "powerHourSchedule": {
     "anchor": "2026-06-13T00:00:00.000Z",
-    "timeslotHours":[
-      16,
-      24
-    ],
-    "durationHours":2,
-    "alwaysModifiers":[
-      "GameplayModifier:GM_Chrysus_EnemyMod"
-    ],
-    "weeklyModifiers":[
+    "timeslotHours": [16, 24],
+    "durationHours": 2,
+    "alwaysModifiers": ["GameplayModifier:GM_Chrysus_EnemyMod"],
+    "weeklyModifiers": [
       ["GameplayModifier:GM_Phoenix_SuperHeroic"],
       ["GameplayModifier:GM_Phoenix_SuperConstructor"],
       ["GameplayModifier:GM_Phoenix_SuperOutlander"],
       ["GameplayModifier:GM_Phoenix_SuperNinja"]
     ]
   },
-
-  "sprites":{
-    "modules":{
-      "Ch7S3":"70329e8f-f377-4a73-90cf-76b7ace87a07",
-      "Ch7S4":"828c9446-3eb8-497e-a282-d95b92243c14",
-      "Ch7MS":"05b7e211-c684-4622-a9e2-10e6ede94d60",
-      "Ch8S1":"9cdd0076-97b9-428c-913a-acb19654245e"
+  "sprites": {
+    "modules": {
+      "Ch7S3": "70329e8f-f377-4a73-90cf-76b7ace87a07",
+      "Ch7S4": "828c9446-3eb8-497e-a282-d95b92243c14",
+      "Ch7MS": "05b7e211-c684-4622-a9e2-10e6ede94d60",
+      "Ch8S1": "9cdd0076-97b9-428c-913a-acb19654245e"
     }
   }
 }

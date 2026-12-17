@@ -1,0 +1,721 @@
+{
+  "MagpieReward:magpiereward_adventure_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Adventure_Quack_Sprite",
+    "ItemName": "Adventure Quack",
+    "ItemDescription": "Upgrade a random item in your inventory at each level",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/sprites/magpiereward_adventure_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Dwarf_Quack.png"
+    }
+  },
+  "MagpieReward:magpiereward_bushranger_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Bushranger_Quack_Sprite",
+    "ItemName": "Bush Quack",
+    "ItemDescription": "Grants a bush on you after a duration, gain a bush on elimination at max level",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/sprites/magpiereward_bushranger_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_BushRanger_Quack.png"
+    }
+  },
+  "MagpieReward:magpiereward_earth_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Earth_Quack_Sprite",
+    "ItemName": "Earth  Quack",
+    "ItemDescription": "Gives 50% Sprite XP earned to all other Sprites in your inventory",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_earth_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Earth_Quack_ui_1.png"
+    }
+  },
+  "MagpieReward:magpiereward_fastlanding_exitcriteria": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_FastLanding_ExitCriteria",
+    "ItemName": "FTUE Exit Criteria",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/fastlandingquests/content/items/rewards/magpiereward_fastlanding_exitcriteria.uasset"
+  },
+  "MagpieReward:magpiereward_fossilmeal_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_FossilMeal_Sprite",
+    "ItemName": "Batman Sprite",
+    "ItemDescription": "Grants the ability to deploy the Bat Cape when leaping!\r\n\r\nIf you\u0027ve already collected this Sprite, you will receive 10,000 Sprite Dust instead.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_fossilmeal_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_FossilMeal_Default_1.png"
+    }
+  },
+  "MagpieReward:magpiereward_jonesy_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Jonesy_Quack_Sprite",
+    "ItemName": "Jonesy Quack",
+    "ItemDescription": "Recover some health or shields after being damaged after a short duration",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/sprites/magpiereward_jonesy_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Jonesy_Quack.png"
+    }
+  },
+  "MagpieReward:magpiereward_klombo_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Klombo_Quack_Sprite",
+    "ItemName": "Klombo Quack",
+    "ItemDescription": "Grants random items at each level, only levels by consuming items",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/sprites/magpiereward_klombo_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Klombo_Quack.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_bloomingpledgesupplydrop_gizmo_s44": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_BloomingPledgeSupplyDrop_Gizmo_S44",
+    "ItemName": "Doom Drop",
+    "ItemDescription": "A villainous Supply Drop to help you doom your enemies. Bring the Doomsday.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_bloomingpledgesupplydrop_gizmo_s44.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_Weapons_Consumable_Gizmo_BloomingPledge_SupplyDrop.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_bloomingpledgesupplydrop_gizmo_s44_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_BloomingPledgeSupplyDrop_Gizmo_S44_UnseenStatus",
+    "ItemName": "Doom Drop - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_bloomingpledgesupplydrop_gizmo_s44_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_cheatcodefinder": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_CheatCodeFinder",
+    "ItemName": "Cheat Code Locator",
+    "ItemDescription": "Locate the nearest Cheat Code, with a small chance to find an Epic or better.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_cheatcodefinder.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Gadgets_CheatCodeFinder_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_cheatcodefinder_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_CheatCodeFinder_UnseenStatus",
+    "ItemName": "Cheat Code Finder - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_cheatcodefinder_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_cosmicthunder_extractionpoints": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_CosmicThunder_ExtractionPoints",
+    "ItemName": "Sprite Dust",
+    "ItemDescription": "Summon Sprites into your collection or purchase Sprite Dust services!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_cosmicthunder_extractionpoints.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteDust_Color_256.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_cubepunk": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_CubePunk",
+    "ItemName": "Cube Punk Sprite",
+    "ItemDescription": "Spot nearby players carrying rare sprites while revealing yourself, and always see the next safe zone!\r\n\r\nIf you\u0027ve already collected this Sprite, you will receive 10,000 Sprite Dust instead.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_cubepunk.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Punk_Cube_ui_1.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_delilah_extractionpoints": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_Delilah_ExtractionPoints",
+    "ItemName": "Sprite Dust",
+    "ItemDescription": "Summon Sprites into your collection or purchase Sprite Dust services!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_delilah_extractionpoints.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteDust_Color_256.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_extractionpoints": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionPoints",
+    "ItemName": "Sprite Dust",
+    "ItemDescription": "Summon Sprites into your collection or purchase Sprite Dust services!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_extractionpoints.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteDust_Color_256.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_extractionrelicfinder_lucky_s43": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionRelicFinder_Lucky_S43",
+    "ItemName": "Lucky Locator",
+    "ItemDescription": "Locate a buried Chest, likely to contain a Sprite you\u0027re looking for!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_extractionrelicfinder_lucky_s43.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_LuckyLocator_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_extractionrelicfinder_lucky_s43_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionRelicFinder_Lucky_S43_UnseenStatus",
+    "ItemName": "Lucky Locator - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_extractionrelicfinder_lucky_s43_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_extractionrelicfinder_lucky_s44": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionRelicFinder_Lucky_S44",
+    "ItemName": "Lucky Locator",
+    "ItemDescription": "Locate a buried Chest, likely to contain a Sprite you\u0027re looking for!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_extractionrelicfinder_lucky_s44.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_LuckyLocator_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_extractionrelicfinder_lucky_s44_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionRelicFinder_Lucky_S44_UnseenStatus",
+    "ItemName": "Lucky Locator - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_extractionrelicfinder_lucky_s44_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_extractionrelicfinder_s43": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionRelicFinder_S43",
+    "ItemName": "Sprite Locator",
+    "ItemDescription": "Locate a buried Chest, containing a random Sprite!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_extractionrelicfinder_s43.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_RelicFinder_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_extractionrelicfinder_s43_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionRelicFinder_S43_UnseenStatus",
+    "ItemName": "Sprite Locator - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_extractionrelicfinder_s43_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_extractionrelicfinder_s44": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionRelicFinder_S44",
+    "ItemName": "Sprite Locator",
+    "ItemDescription": "Locate a buried Chest, containing a random Sprite!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_extractionrelicfinder_s44.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_RelicFinder_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_extractionrelicfinder_s44_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionRelicFinder_S44_UnseenStatus",
+    "ItemName": "Lucky Locator - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_extractionrelicfinder_s44_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_extractionsitebooster": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_ExtractionSiteBooster",
+    "ItemName": "Extraction Site Booster",
+    "ItemDescription": "Use at an Extraction Site to boost its next Crate for bonus Sprite Dust!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_extractionsitebooster.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_ExtractionSiteBooster_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_flameceleb_spriteflare_s43": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_FlameCeleb_SpriteFlare_S43",
+    "ItemName": "Golden Firework",
+    "ItemDescription": "Celebrate with Sprite Dust raining across the map!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_flameceleb_spriteflare_s43.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_Consumable_fireworks_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_flameceleb_spriteflare_s43_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_FlameCeleb_SpriteFlare_S43_UnseenStatus",
+    "ItemName": "Golden Firework - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_flameceleb_spriteflare_s43_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_galaxydemon": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_GalaxyDemon",
+    "ItemName": "Galaxy Demon Sprite",
+    "ItemDescription": "Recharge health and shields with every elimination, and grab extra ammo from every pickup!\r\n\r\nIf you\u0027ve already collected this Sprite, you will receive 10,000 Sprite Dust instead.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_galaxydemon.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_RedDemon_Galaxy_1.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_gemdrifter": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_GemDrifter",
+    "ItemName": "Gem Aura Sprite",
+    "ItemDescription": "Earn explosive leaps by damaging enemies, and shrug off any fall along the way!\r\n\r\nIf you\u0027ve already collected this Sprite, you will receive 10,000 Sprite Dust instead.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_gemdrifter.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Drifter_Gem_ui_1.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_holofoilseven": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_HolofoilSeven",
+    "ItemName": "Holofoil Seven Sprite",
+    "ItemDescription": "Light up enemy footsteps for your whole Squad, and find rare sprites in chests more often!\r\n\r\nIf you\u0027ve already collected this Sprite, you will receive 10,000 Sprite Dust instead.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_holofoilseven.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Seven_Holofoil_ui_1.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_junkfoodbucket": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_JunkFoodBucket",
+    "ItemName": "Snack-O\u0027-Lantern",
+    "ItemDescription": "Toss to smash it open and spill a pile of Exotic Candy. Trick or treat yourself.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_junkfoodbucket.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Pickup_JunkFoodRift_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_junkfoodbucket_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_JunkFoodBucket_UnseenStatus",
+    "ItemName": "Junk Food Bucket (WIP) - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_junkfoodbucket_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_llamasupplydrop": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_LlamaSupplyDrop",
+    "ItemName": "Llama Supply Drop",
+    "ItemDescription": "Call in a boosted, llama-themed supply drop at your location.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_llamasupplydrop.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Gadgets_LlamaSupplyDropCaller_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_llamasupplydrop_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_LlamaSupplyDrop_UnseenStatus",
+    "ItemName": "Llama Supply Drop - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_llamasupplydrop_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_luckylocator": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_LuckyLocator",
+    "ItemName": "Lucky Locator",
+    "ItemDescription": "Locate a buried Chest, likely to contain a Sprite you\u0027re looking for!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_luckylocator.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_LuckyLocator_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_luckylocator_s42": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_LuckyLocator_S42",
+    "ItemName": "Lucky Locator",
+    "ItemDescription": "Locate a buried Chest, likely to contain a Sprite you\u0027re looking for!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_luckylocator_s42.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_LuckyLocator_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_luckylocator_s42_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_LuckyLocator_S42_UnseenStatus",
+    "ItemName": "Lucky Locator - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_luckylocator_s42_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_portablecrategizmo_s44": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_PortableCrateGizmo_S44",
+    "ItemName": "Port-A-Crate",
+    "ItemDescription": "Toss to call in an Extraction Crate anywhere. Extract all your Sprites before it leaves!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_portablecrategizmo_s44.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_Gizmo_PortACrate_S.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_portablecrategizmo_s44_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_PortableCrateGizmo_S44_UnseenStatus",
+    "ItemName": "Port-A-Crate - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_portablecrategizmo_s44_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_portableextractor_s44": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_PortableExtractor_S44",
+    "ItemName": "Portable Extractor",
+    "ItemDescription": "Extract your equipped Sprite from any location on the island!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_portableextractor_s44.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_RelicExtractor_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_portableextractor_s44_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_PortableExtractor_S44_UnseenStatus",
+    "ItemName": "Portable Extractor - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_portableextractor_s44_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_previousseason_extractionpoints": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_PreviousSeason_ExtractionPoints",
+    "ItemName": "Sprite Dust",
+    "ItemDescription": "Summon Sprites into your collection or purchase Sprite Dust services!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_previousseason_extractionpoints.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteDust_Color_256.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_relicextractor": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_RelicExtractor",
+    "ItemName": "Portable Extractor",
+    "ItemDescription": "Extract your equipped Sprite from anywhere on the island!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_relicextractor.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_RelicExtractor_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_relicextractor_s42": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_RelicExtractor_S42",
+    "ItemName": "Portable Extractor",
+    "ItemDescription": "Extract your equipped Sprite from any location on the island!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_relicextractor_s42.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_RelicExtractor_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_relicextractor_s42_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_RelicExtractor_S42_UnseenStatus",
+    "ItemName": "Portable Extractor - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_relicextractor_s42_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_relicextractor_s43": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_RelicExtractor_S43",
+    "ItemName": "Portable Extractor",
+    "ItemDescription": "Extract your equipped Sprite from any location on the island!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_relicextractor_s43.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_RelicExtractor_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_relicextractor_s43_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_RelicExtractor_S43_UnseenStatus",
+    "ItemName": "Portable Extractor - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_relicextractor_s43_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_relicfinder": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_RelicFinder",
+    "ItemName": "Sprite Locator",
+    "ItemDescription": "Locate a buried Chest, containing a random Sprite!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_morningbell_relicfinder.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Consumable_RelicFinder_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_runsavergizmo_s44": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_RunSaverGizmo_S44",
+    "ItemName": "Infinite Anchor",
+    "ItemDescription": "Protect your Infinite Run this match. Lose, and keep your run level and starting loadout.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_runsavergizmo_s44.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_Weapons_Consumable_Gizmo_RunSaver_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_runsavergizmo_s44_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_RunSaverGizmo_S44_UnseenStatus",
+    "ItemName": "Infinite Anchor - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_runsavergizmo_s44_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_smugglerextractionkey": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_SmugglerExtractionKey",
+    "ItemName": "Extraction Accelerator",
+    "ItemDescription": "Silently initiate a nearby extraction, summoning the crate instantly.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_smugglerextractionkey.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Gadgets_SmugglersKey_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_smugglerextractionkey_s43": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_SmugglerExtractionKey_S43",
+    "ItemName": "Extraction Accelerator",
+    "ItemDescription": "Silently initiate a nearby extraction site, summoning the crate instantly.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_smugglerextractionkey_s43.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Gadgets_SmugglersKey_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_smugglerextractionkey_s43_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_SmugglerExtractionKey_S43_UnseenStatus",
+    "ItemName": "Extraction Accelerator - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_delilah/content/items/rewards/magpiereward_morningbell_smugglerextractionkey_s43_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_smugglerextractionkey_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_SmugglerExtractionKey_UnseenStatus",
+    "ItemName": "Smuggler Extraction Key - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_smugglerextractionkey_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_spicytaco": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_SpicyTaco",
+    "ItemName": "Spicy Taco",
+    "ItemDescription": "Heal up and gain a speed and stamina boost. Full squad? Taco Time party!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_spicytaco.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Gadgets_TacoTuesday_ui.png"
+    }
+  },
+  "MagpieReward:magpiereward_morningbell_spicytaco_unseenstatus": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_SpicyTaco_UnseenStatus",
+    "ItemName": "Spicy Taco - UnseenStatus",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/magpiereward_morningbell_spicytaco_unseenstatus.uasset"
+  },
+  "MagpieReward:magpiereward_morningbell_turtlepecan_extractionpoints": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_MorningBell_TurtlePecan_ExtractionPoints",
+    "ItemName": "Sprite Dust",
+    "ItemDescription": "Summon Sprites into your collection or purchase Sprite Dust services!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/magpiereward_morningbell_turtlepecan_extractionpoints.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteDust_Color_256.png"
+    }
+  },
+  "MagpieReward:magpiereward_nox_sprite_variant_frozen": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Nox_Sprite_Variant_Frozen",
+    "ItemName": "Frozen Nox",
+    "ItemDescription": "All cooldown and recharge times are reduced! Reduction increases with each Level Up!\r\n\r\nIf you\u0027ve already collected this Sprite, you will receive 2,100 Sprite Dust instead.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/sprites/magpiereward_nox_sprite_variant_frozen.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Nox_Frozen.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_extractionpoints": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_ExtractionPoints",
+    "ItemName": "Sprite Dust",
+    "ItemDescription": "Summon Sprites into your collection or purchase Sprite Dust services!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/magpiereward_polarisquests_extractionpoints.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteDust_Color_256.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_01": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_01",
+    "ItemName": "Crown Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_01.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Crown.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_02": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_02",
+    "ItemName": "Cheat Master Crown Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_02.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Crown_Cheatmaster.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_03": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_03",
+    "ItemName": "Gold Crown Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_03.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Crown_Gold.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_04": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_04",
+    "ItemName": "Loot Hacker Crown Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_04.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Crown_Hacker.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_05": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_05",
+    "ItemName": "Bounty Hunter Crown Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_05.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Crown_BountyHunter.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_06": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_06",
+    "ItemName": "Spooky Dash Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_06.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_PhaseDash.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_07": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_07",
+    "ItemName": "Gold Spooky Dash Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_07.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_PhaseDash_Gold.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_08": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_08",
+    "ItemName": "Klombo Sprite",
+    "ItemDescription": "Grants random items at each level, only levels up by consuming items. Item quality increases with each Level Up!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_08.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Klombo.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_09": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_09",
+    "ItemName": "Cheat Master Klombo Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_09.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Klombo_Cheatmaster.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_10": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_10",
+    "ItemName": "Gold Klombo Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_10.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Klombo_Gold.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_11": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_11",
+    "ItemName": "Loot Hacker Klombo Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_11.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Klombo_Hacker.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_12": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_12",
+    "ItemName": "Bounty Hunter Klombo Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_12.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Klombo_BountyHunter.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_13": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_13",
+    "ItemName": "Trick or Treat Klombo Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_polarisquests_sprite_13.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Klombo_TrickTreat.png"
+    }
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_fillergrunt": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_FillerGrunt",
+    "ItemName": "John Wick Sprite",
+    "ItemDescription": "Knocking players reveals others nearby",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/magpiereward_polarisquests_sprite_fillergrunt.uasset"
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_peely": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_Peely",
+    "ItemName": "Peely Sprite",
+    "ItemDescription": "Emits a ping for players with rare sprites nearby, but marks you on the map",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/magpiereward_polarisquests_sprite_peely.uasset"
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_zeropoint": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_ZeroPoint",
+    "ItemName": "Zero Point Sprite",
+    "ItemDescription": "Spawn a Shield Bubble Jr. when you use a healing item on yourself (excluding splashes and grenades)",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/magpiereward_polarisquests_sprite_zeropoint.uasset"
+  },
+  "MagpieReward:magpiereward_polarisquests_sprite_zeropointgem": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_PolarisQuests_Sprite_ZeroPointGem",
+    "ItemName": "Gem Zero Point Sprite",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/magpiereward_polarisquests_sprite_zeropointgem.uasset"
+  },
+  "MagpieReward:magpiereward_s42_polarisquests_extractionpoints": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_S42_PolarisQuests_ExtractionPoints",
+    "ItemName": "Sprite Dust",
+    "ItemDescription": "Summon Sprites into your collection or purchase Sprite Dust services!",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/polarisquests_shooters/content/items/magpie/entitlementreward/s42/magpiereward_s42_polarisquests_extractionpoints.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_UI_SpriteExtraction_SpriteDust_Color_256.png"
+    }
+  },
+  "MagpieReward:magpiereward_snowman_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Snowman_Sprite",
+    "ItemName": "Snowbud",
+    "ItemDescription": "Power up your sliding with ice, allowing you to slide faster. Speed increases with each Level Up!\r\n\r\nIf you\u0027ve already collected this Sprite, you will receive 1,750 Sprite Dust instead.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/sprites/magpiereward_snowman_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Snowman.png"
+    }
+  },
+  "MagpieReward:magpiereward_snowman_sprite_variant_frozen": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Snowman_Sprite_Variant_Frozen",
+    "ItemName": "Frozen Snowbud",
+    "ItemDescription": "Power up your sliding with ice, allowing you to slide faster. Speed increases with each Level Up!\r\n\r\nIf you\u0027ve already collected this Sprite, you will receive 2,100 Sprite Dust instead.",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_turtlepecan/content/items/rewards/sprites/magpiereward_snowman_sprite_variant_frozen.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Snowman_Frozen.png"
+    }
+  },
+  "MagpieReward:magpiereward_spitfire_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Spitfire_Quack_Sprite",
+    "ItemName": "Spitfire  Quack",
+    "ItemDescription": "Gives 50% Sprite XP earned to all other Sprites in your inventory",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_spitfire_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Fire_Quack_ui_1.png"
+    }
+  },
+  "MagpieReward:magpiereward_spooky_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Spooky_Quack_Sprite",
+    "ItemName": "Spooky Dash Quack",
+    "ItemDescription": "(Active - Jump In Air) Spooky Dash lets you phase through some objects. Gain charges over time",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_cosmicthunder/content/items/rewards/sprites/magpiereward_spooky_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_PhaseDash_Quack.png"
+    }
+  },
+  "MagpieReward:magpiereward_water_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_Water_Quack_Sprite",
+    "ItemName": "Water Quack",
+    "ItemDescription": "Gives 50% Sprite XP earned to all other Sprites in your inventory",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_water_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_Water_Quack_ui_1.png"
+    }
+  },
+  "MagpieReward:magpiereward_zeropoint_quack_sprite": {
+    "Type": "MagpieReward",
+    "Name": "MagpieReward_ZeroPoint_Quack_Sprite",
+    "ItemName": "Zero Point Quack",
+    "ItemDescription": "Gives 50% Sprite XP earned to all other Sprites in your inventory",
+    "AssetPath": "fortnitegame/plugins/gamefeatures/morningbellitems_orangeremote/content/items/rewards/magpiereward_zeropoint_quack_sprite.uasset",
+    "ImagePaths": {
+      "SmallPreview": "ExportedImages\\T_Icon_BR_Creature_Sprite_ZeroPoint_Quack_ui_1.png"
+    }
+  }
+}
